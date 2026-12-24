@@ -1,0 +1,7 @@
+[About](#about)
+[News](#news)
+[All Publications](archive.html#publications)
+[Research Projects](archive.html#research)
+[CV](documents/CV.pdf)
+[Services](archive.html#service)
+[Awards & Honors](archive.html#honors)

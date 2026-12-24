@@ -1,36 +1,28 @@
-# Shaid Hasan — personal academic website
+# Shaid Hasan · Homepage
 
-A responsive, static site for GitHub Pages, based on Shaid Hasan's supplied CV and existing Google Site. The portrait sidebar and publication layout are inspired by https://adildsw.com/; implementation and styling are original.
+Edit the files in [content](content/) directly on GitHub or locally. Commit and push to the Pages branch. No build step is needed. Preview with `python3 -m http.server 8000 --bind 127.0.0.1` and open http://127.0.0.1:8000/. Opening index.html directly will prevent the browser from loading Markdown.
 
-## Preview locally
+- [Profile](content/profile.md) — first image, linked icons, bullet list of interests, then the statement. Put a new portrait in images/ and change the filename. Only the original profile.png has a custom zoom.
+- [About](content/about.md) — use one # heading for your name and blank lines between paragraphs.
+- [News](content/news.md) — add a ## date heading and text above the first item. Entries appear in file order.
+- [Navigation](content/navigation.md) — one Markdown link per tab. Replace documents/CV.pdf to update both CV links.
+- [Selected publications](content/selected-publications.md) — copy the block below. Each ## starts a card. Move the entire block to reorder. Omit any links you do not have.
 
-From this folder, run:
+```md
+## My paper title
+Image: robot.jpg
 
-```sh
-python3 -m http.server 8000
+Authors: **Shaid Hasan**, Coauthor Name
+
+Venue: Conference name and year
+
+[Paper](documents/papers/robot.pdf)
+[Video](https://example.org/video)
+[Code](https://example.org/code)
+
+---
 ```
 
-Open http://localhost:8000. No build tools or package installation are needed.
+Place robot.jpg in images/publications/. Replace the entire demo.png#… value with the filename. The three temporary thumbnails display regions of the supplied mockup. Use a wide image around 1.9:1. Other paths are relative to the repository root. Use filenames without spaces. Write a literal contribution star as `\*`.
 
-## Publish on GitHub Pages
-
-Commit and push these files to `main`. In the GitHub repository, open **Settings → Pages**, select **Deploy from a branch**, and select **main / (root)**. The site will be available at https://shaid-hasan.github.io/ after GitHub finishes deployment. `.nojekyll` allows the static files to be served directly.
-
-## Editing
-
-- `index.html`: biography, news, publications, experience, service, and links. All content remains readable without JavaScript.
-- `styles.css`: layout, typography, responsive rules, and print styles.
-- `script.js`: publication filters/search, research deep links, and active navigation.
-- `assets/shaid-hasan.jpg`: portrait recovered from Shaid's existing Google Site, displayed with CSS cropping.
-- `assets/Shaid_Hasan_CV.pdf`: original supplied CV, offered as a download/view link.
-
-For a new publication, duplicate an existing `<article class="publication">`, give it a unique `id`, and set `data-category` to `robotics`, `hci`, `review`, or `other`. Update the title, authors, venue, year, and link. Search and counts update automatically. Preserve submission statuses for unpublished papers.
-
-Publication links are explicitly labeled Scholar searches; no unverified paper URLs or DOIs are included. Google Fonts is the only external page resource; system sans-serif fonts are used if it is unavailable. The site does not include analytics, cookies, or a contact-form service.
-
-## Content sources
-
-- Supplied `Shaid_Hasan_CV_UVA_v4_0.pdf` (profile, publication list and statuses, awards, grants, mentoring, experience).
-- https://sites.google.com/view/shaid-hasan (research statement, news, portrait, Google Scholar link).
-
-Profile content last reviewed December 24, 2026. This repository preparation does not itself publish changes.
+The remaining tabs use sections of archive.html from the previous design until dedicated pages are built. Its publication list is separate. The homepage loads trusted repository Markdown using the bundled [Marked](vendor/LICENSE.md) library and requires JavaScript.
