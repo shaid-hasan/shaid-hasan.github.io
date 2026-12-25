@@ -18,18 +18,22 @@
   --card-title-color: #000;
   --card-title-size: 19px;
   --year-color: #494949;
-  --project-photo-height: 285px;
+  --project-title-size: 20px;
+  --project-body-size: 16px;
+  --project-photo-height: 260px;
 
   /* Text */
   --font: "Plus Jakarta Sans", Arial, sans-serif;
   --name-size: 24px;
-  --body-size: 16px;
+  --body-size: 15px;
   --body-leading: 1.625;
   --nav-size: 15px;
   --heading-size: 20px;
   --tag-size: 12px;
+  --news-tab-size: 14px;
+  --news-tab-heading: 18px;
   --news-heading: 20px;
-  --news-size: 14px;
+  --news-size: 15px;
   --news-gap: 4px;
 
   /* Publications */

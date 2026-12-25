@@ -116,6 +116,74 @@ function paper({title, lines}) {
   return card;
 }
 
+function renderPublications(page, source) {
+  const sections = groups(source);
+  const controls = element('div', '', 'view-switch');
+  controls.setAttribute('role', 'group');
+  controls.setAttribute('aria-label', 'Publication view');
+  const results = element('div', '', 'publication-results');
+  page.append(controls, results);
+
+  function show(list) {
+    for (const button of controls.children) {
+      button.setAttribute('aria-pressed', String(button.dataset.view === (list ? 'list' : 'grid')));
+    }
+    results.replaceChildren();
+    if (!list) {
+      for (const {heading, cards} of sections) {
+        results.append(element('h2', inline(heading)), ...cards.map(paper));
+      }
+      return;
+    }
+
+    const years = new Map();
+    for (const {title, lines} of sections.flatMap(section => section.cards)) {
+      const venue = lines.find(line => /^Venue:/i.test(line))?.slice(6).trim() || '';
+      const year = /submission|under review|major revision/i.test(venue)
+        ? 'Under review' : venue.match(/\b(?:19|20)\d{2}\b/)?.[0] || 'Undated';
+      if (!years.has(year)) years.set(year, element('ul', '', 'year-list'));
+      const item = element('li');
+      const paperLine = lines.find(line => /^\[Paper\]\(/i.test(line.trim()));
+      const link = paperLine && element('span', inline(paperLine)).querySelector('a[href]');
+      item.append(element('strong', inline(title)));
+      if (link) {
+        link.textContent = 'Paper';
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        item.append(' ', link);
+      }
+      const authors = lines.find(line => /^Authors:/i.test(line))?.slice(8).trim();
+      if (authors) item.append(element('p', inline(authors), 'authors'));
+      item.append(element('span', inline(venue)));
+      const actions = element('div', '', 'actions');
+      for (const line of lines.filter(line => /^\[(PDF|Website)\]\(/i.test(line.trim()))) {
+        const resource = element('span', inline(line)).querySelector('a[href]');
+        if (resource?.getAttribute('href')) {
+          resource.dataset.label = resource.textContent.trim();
+          resource.target = '_blank';
+          resource.rel = 'noopener noreferrer';
+          actions.append(resource);
+        }
+      }
+      const bib = lines.find(line => /^BibTeX:/i.test(line))?.slice(7).trim();
+      item.append(actions);
+      if (bib) addCitation(actions, item, bib);
+      if (!actions.childElementCount) actions.remove();
+      years.get(year).append(item);
+    }
+    const order = [...years.keys()].sort((a,b) => (Number(b) || 0) - (Number(a) || 0));
+    for (const year of order) results.append(element('h2', year), years.get(year));
+  }
+
+  for (const view of ['grid', 'list']) {
+    const button = element('button', view === 'grid' ? 'Grid' : 'List');
+    button.dataset.view = view;
+    button.onclick = () => show(view === 'list');
+    controls.append(button);
+  }
+  show(false);
+}
+
 function renderNews(feed, news) {
   for (const group of news.split(/^# +/m).filter(Boolean)) {
     const year = document.createElement(feed.id === 'updates' ? 'h3' : 'h2');
@@ -202,7 +270,7 @@ function detailsPage(page, source, services) {
 }
 
 async function load() {
-  const names = ['profile','navigation','news','about','selected-publications','publications','projects','services','awards'];
+  const names = ['profile','navigation','news','news-tab','about','selected-publications','publications','projects','services','awards'];
   const content = Object.fromEntries(await Promise.all(names.map(async name => [name, await read(name)])));
   select('#profile').innerHTML = marked.parse(content.profile);
   for (const link of select('#profile').querySelectorAll('a')) {
@@ -210,7 +278,7 @@ async function load() {
     link.rel = 'noopener noreferrer';
   }
   select('nav').innerHTML = inline(content.navigation);
-  renderNews(select('#updates'), content.news);
+  renderNews(select('#updates'), content['news-tab']);
 
   function navigate() {
     const page = select('#page');
@@ -237,9 +305,7 @@ async function load() {
         renderNews(page, content.news);
         break;
       case 'publications':
-        for (const {heading,cards} of groups(content.publications)) {
-          page.append(element('h2',inline(heading)), ...cards.map(paper));
-        }
+        renderPublications(page, content.publications);
         break;
       case 'projects':
         page.append(...entries(content.projects).map(project));

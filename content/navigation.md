@@ -1,7 +1,7 @@
 [About](#about)
 [News](#news)
 [Publications](#publications)
-[Research Projects](#projects)
+[Research](#projects)
 [Services](#services)
 [Awards & Honors](#awards)
 [CV](documents/CV.pdf)

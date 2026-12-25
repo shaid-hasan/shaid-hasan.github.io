@@ -5,5 +5,6 @@
 [![GitHub](images/icons/github.svg)](https://github.com/shaid-hasan)
 [![LinkedIn](images/icons/linkedin.png)](https://www.linkedin.com/in/shaidhasan)
 
-- Human-Robot Interaction
 - Robot Learning
+
+- Human-Robot Interaction
