@@ -4,7 +4,7 @@
 ## VECTOR: Decentralized Task Planning with Verification and Adaptive Execution for Multi-Robot Systems
 Image: vector.png
 
-Authors: Sujan Sarker\*, **Shaid Hasan**\*, Ben Kessler, Nicholas Lyall, Tariq Iqbal
+Authors: Sujan Sarker\*, <u>Shaid Hasan</u>\*, Ben Kessler, Nicholas Lyall, Tariq Iqbal
 
 Venue: IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) 2026
 
@@ -19,7 +19,7 @@ BibTeX: vector.bib
 ## Multimodal Sensory E-skin and Synchronized Haptic Interfaces for Augmented Human-Robot Interaction
 Image: nature.png
 
-Authors: Inbo Sim, Byungjoon Bae, **Shaid Hasan**, Wonjun Cho, Jikai Liu, Liheng Cai, Junseok Heo, Tariq Iqbal, Seongkook Heo, Kyusang Lee
+Authors: Inbo Sim, Byungjoon Bae, <u>Shaid Hasan</u>, Wonjun Cho, Jikai Liu, Liheng Cai, Junseok Heo, Tariq Iqbal, Seongkook Heo, Kyusang Lee
 
 Venue: Nature Electronics 2026
 
@@ -27,7 +27,7 @@ Venue: Nature Electronics 2026
 ## Impact of Adaptive Feedback in Multimodal Human-Agent Interaction
 Image: Feedback_ICMI.png
 
-Authors: **Shaid Hasan**\*, Sujan Sarker\*, Tariq Iqbal
+Authors: <u>Shaid Hasan</u>\*, Sujan Sarker\*, Tariq Iqbal
 
 Venue: ACM International Conference on Multimodal Interaction (ICMI) 2026
 
@@ -40,7 +40,7 @@ BibTeX: feedback.bib
 ## Leveraging Preferences for Adaptive Decision-Making in Human-Robot Interaction
 Image: preference_IROS.png
 
-Authors: Sujan Sarker, **Shaid Hasan**, JinHong Zhao, Tariq Iqbal
+Authors: Sujan Sarker, <u>Shaid Hasan</u>, JinHong Zhao, Tariq Iqbal
 
 Venue: IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) 2026
 
@@ -54,7 +54,7 @@ BibTeX: preferences.bib
 ## Who Gets Help? How Fair Collaboration Strategies Shape Perceptions of Robots in Human-Robot Teams
 Image: fairness_roman.png
 
-Authors: Sujan Sarker, **Shaid Hasan**, Haley N. Green, Tariq Iqbal
+Authors: Sujan Sarker, <u>Shaid Hasan</u>, Haley N. Green, Tariq Iqbal
 
 Venue: IEEE International Conference on Robot and Human Interactive Communication (RO-MAN) 2026
 
@@ -68,7 +68,7 @@ BibTeX: help.bib
 ## M2HRI: An LLM-Driven Multimodal Multi-Agent Framework for Personalized Human-Robot Interaction
 Image: M2HRI.png
 
-Authors: **Shaid Hasan**, Breenice Lee, Sujan Sarker, Tariq Iqbal
+Authors: <u>Shaid Hasan</u>, Breenice Lee, Sujan Sarker, Tariq Iqbal
 
 Venue: IEEE International Conference on Robot and Human Interactive Communication (RO-MAN) 2026
 
@@ -83,7 +83,7 @@ BibTeX: m2hri.bib
 ## A Holistic Evaluation of Teleoperation Interfaces for Robotic Manipulation
 Image: THRI_Teleop.jpg
 
-Authors: **Shaid Hasan**, Mohammad Samin Yasar, Tariq Iqbal
+Authors: <u>Shaid Hasan</u>, Mohammad Samin Yasar, Tariq Iqbal
 
 Venue: ACM Transactions on Human-Robot Interaction (THRI) 2025
 
@@ -95,7 +95,7 @@ BibTeX: teleoperation.bib
 ## M2RL: A Multimodal Multi-Interface Dataset for Robot Learning from Human Demonstrations
 Image: M2RL.png
 
-Authors: **Shaid Hasan**\*, Mohammad Samin Yasar\*, Tariq Iqbal
+Authors: <u>Shaid Hasan</u>\*, Mohammad Samin Yasar\*, Tariq Iqbal
 
 Venue: ACM International Conference on Multimodal Interaction (ICMI) 2024
 
@@ -109,7 +109,7 @@ BibTeX: m2rl.bib
 ## “ShishuShurokkha”: A Transformative Justice Approach for Combating Child Sexual Abuse in Bangladesh
 Image: ShishuShurokkha_CHI.png
 
-Authors: Sharifa Sultana, Sadia Tasnuva Pritha, Rahnuma Tasnim, Anik Das, Miss. Rokeya Akter Akter, **Shaid Hasan**, S.M. Raihanul Alam, Muhammad Ashad Kabir, Syed Ishtiaque Ahmed
+Authors: Sharifa Sultana, Sadia Tasnuva Pritha, Rahnuma Tasnim, Anik Das, Miss. Rokeya Akter Akter, <u>Shaid Hasan</u>, S.M. Raihanul Alam, Muhammad Ashad Kabir, Syed Ishtiaque Ahmed
 
 Venue: ACM CHI Conference on Human Factors in Computing Systems (CHI) 2022
 
@@ -121,7 +121,7 @@ BibTeX: shishushurokkha.bib
 ## “Kabootar”: Towards Informal, Trustworthy, and Community-Based FinTech for Marginalized Immigrants
 Image: kabotar.png
 
-Authors: Yasaman Rohanifar, Sharifa Sultana, **Shaid Hasan**, Priyank Chandra, Syed Ishtiaque Ahmed
+Authors: Yasaman Rohanifar, Sharifa Sultana, <u>Shaid Hasan</u>, Priyank Chandra, Syed Ishtiaque Ahmed
 
 Venue: ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW) 2022
 
@@ -133,7 +133,7 @@ BibTeX: kabootar.bib
 ## Imagined Online Communities: Communionship, Sovereignty, and Inclusiveness in Bangladeshi Facebook Groups
 Image:
 
-Authors: Sharifa Sultana, Pratyasha Saha, **Shaid Hasan**, S.M. Raihanul Alam, Miss. Rokeya Akter Akter, Md Mirajul Islam, Raihan Islam Arnob, A.K.M. Najmul Islam, Mahdi Nasrullah Al-Ameen, Syed Ishtiaque Ahmed
+Authors: Sharifa Sultana, Pratyasha Saha, <u>Shaid Hasan</u>, S.M. Raihanul Alam, Miss. Rokeya Akter Akter, Md Mirajul Islam, Raihan Islam Arnob, A.K.M. Najmul Islam, Mahdi Nasrullah Al-Ameen, Syed Ishtiaque Ahmed
 
 Venue: ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW) 2022
 
@@ -145,7 +145,7 @@ BibTeX: communities.bib
 ## “Unmochon”: A Tool to Combat Online Sexual Harassment over Facebook Messenger
 Image: unmochon.png
 
-Authors: Sharifa Sultana, Mitrasree Deb, Ananya Bhattacharjee, **Shaid Hasan**, S.M. Raihanul Alam, Trishna Chakraborty, Prianka Roy, Samira Fairuz Ahmed, M Ashraful Amin, Najmul Islam, Syed Ishtiaque Ahmed
+Authors: Sharifa Sultana, Mitrasree Deb, Ananya Bhattacharjee, <u>Shaid Hasan</u>, S.M. Raihanul Alam, Trishna Chakraborty, Prianka Roy, Samira Fairuz Ahmed, M Ashraful Amin, Najmul Islam, Syed Ishtiaque Ahmed
 
 Venue: ACM CHI Conference on Human Factors in Computing Systems (CHI) 2021
 
@@ -159,7 +159,7 @@ BibTeX: unmochon.bib
 ## Opaque Obstacles: The Role of Stigma, Rumor, and Superstition in Limiting Women’s Access to Computing in Rural Bangladesh
 Image: opaque obstacles.png
 
-Authors: Sharifa Sultana, Ilan Mandel, **Shaid Hasan**, S.M. Raihanul Alam, Khandaker Reaz Mahmud, Zinnat Sultana, Syed Ishtiaque Ahmed
+Authors: Sharifa Sultana, Ilan Mandel, <u>Shaid Hasan</u>, S.M. Raihanul Alam, Khandaker Reaz Mahmud, Zinnat Sultana, Syed Ishtiaque Ahmed
 
 Venue: ACM SIGCAS Conference on Computing and Sustainable Societies (COMPASS) 2021
 
@@ -171,7 +171,7 @@ BibTeX: obstacles.bib
 ## Elastic Phonon Dephasing in Zigzag Graphene Nanoribbon
 Image: phonon.png
 
-Authors: **Shaid Hasan**, Nashmin Alam, Nazmul Alam, Mahbub Alam
+Authors: <u>Shaid Hasan</u>, Nashmin Alam, Nazmul Alam, Mahbub Alam
 
 Venue: International Conference on Electrical and Computer Engineering (ICECE) 2018
 
@@ -187,7 +187,7 @@ BibTeX: phonon.bib
 ## A Multimodal Framework for Human-Multi-Agent Interaction
 Image: HRI_workshop.png
 
-Authors: **Shaid Hasan**, Breenice Lee, Sujan Sarker, Tariq Iqbal
+Authors: <u>Shaid Hasan</u>, Breenice Lee, Sujan Sarker, Tariq Iqbal
 
 Venue: Multi-Agentic Systems in HRI Workshop · ACM/IEEE International Conference on Human-Robot Interaction (HRI) 2026
 
@@ -199,7 +199,7 @@ BibTeX: workshop.bib
 ## “Oshudh Poro”: A Mobile-Phone Application to Support Personal Medication Management of Low-literate Rural Bangladeshi Women
 Image: osudh poro.png
 
-Authors: **Shaid Hasan**, S.M. Raihanul Alam, Sharifa Sultana, Syed Ishtiaque Ahmed
+Authors: <u>Shaid Hasan</u>, S.M. Raihanul Alam, Sharifa Sultana, Syed Ishtiaque Ahmed
 
 Venue: ACM SIGCAS Conference on Computing and Sustainable Societies (COMPASS) 2021
 
@@ -211,7 +211,7 @@ BibTeX: oshudh.bib
 ## Understanding the Sensibility of Social Media Use and Privacy with Bangladeshi Facebook Group Users
 Image: sensibillity.png
 
-Authors: Sharifa Sultana, **Shaid Hasan**, Syed Ishtiaque Ahmed
+Authors: Sharifa Sultana, <u>Shaid Hasan</u>, Syed Ishtiaque Ahmed
 
 Venue: ACM SIGCAS Conference on Computing and Sustainable Societies (COMPASS) 2020
 
@@ -223,7 +223,7 @@ BibTeX: privacy.bib
 ## “Shada Baksho”: A Hardware Device to Explore the Fears of Using Mobile Phones among the Rural Women of Bangladesh
 Image: shada bakso.png
 
-Authors: Sharifa Sultana, **Shaid Hasan**, K. R. Mahmud, S.M. Raihanul Alam, Syed Ishtiaque Ahmed
+Authors: Sharifa Sultana, <u>Shaid Hasan</u>, K. R. Mahmud, S.M. Raihanul Alam, Syed Ishtiaque Ahmed
 
 Venue: International Conference on Information and Communication Technologies and Development (ICTD) 2019
 
@@ -237,13 +237,13 @@ BibTeX: shada.bib
 ## SAFER: Verified Plan Reuse for Long-Horizon Robot Task Planning
 Image:
 
-Authors: **Shaid Hasan**, Tariq Iqbal
+Authors: <u>Shaid Hasan</u>, Tariq Iqbal
 
 Venue: IEEE International Conference on Robotics and Automation (ICRA) 2027 submission · Under review
 
 ## Effects of Robot’s Policies on Perception of Fairness in Human-Robot Collaborative Tasks
 Image:
 
-Authors: Sujan Sarker, **Shaid Hasan**, Haley N. Green, Tariq Iqbal
+Authors: Sujan Sarker, <u>Shaid Hasan</u>, Haley N. Green, Tariq Iqbal
 
 Venue: ACM Transactions on Human-Robot Interaction (THRI) submission · Major revision

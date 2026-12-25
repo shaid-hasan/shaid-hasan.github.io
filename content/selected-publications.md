@@ -1,7 +1,7 @@
 ## VECTOR: Decentralized Task Planning with Verification and Adaptive Execution for Multi-Robot Systems
 Image: vector.png
 
-Authors: Sujan Sarker\*, **Shaid Hasan**\*, Ben Kessler, Nicholas Lyall, Tariq Iqbal
+Authors: Sujan Sarker\*, <u>Shaid Hasan</u>\*, Ben Kessler, Nicholas Lyall, Tariq Iqbal
 
 Venue: IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) 2026
 
@@ -18,7 +18,7 @@ BibTeX: vector.bib
 ## Multimodal Sensory E-skin and Synchronized Haptic Interfaces for Augmented Human-Robot Interaction
 Image: nature.png
 
-Authors: Inbo Sim, Byungjoon Bae, **Shaid Hasan**, Wonjun Cho, Jikai Liu, Liheng Cai, Junseok Heo, Tariq Iqbal, Seongkook Heo, Kyusang Lee
+Authors: Inbo Sim, Byungjoon Bae, <u>Shaid Hasan</u>, Wonjun Cho, Jikai Liu, Liheng Cai, Junseok Heo, Tariq Iqbal, Seongkook Heo, Kyusang Lee
 
 Venue: Nature Electronics 2026
 
@@ -27,7 +27,7 @@ Venue: Nature Electronics 2026
 ## Impact of Adaptive Feedback in Multimodal Human-Agent Interaction
 Image: Feedback_ICMI.png
 
-Authors: **Shaid Hasan**\*, Sujan Sarker\*, Tariq Iqbal
+Authors: <u>Shaid Hasan</u>\*, Sujan Sarker\*, Tariq Iqbal
 
 Venue: ACM International Conference on Multimodal Interaction (ICMI) 2026
 
@@ -41,7 +41,7 @@ BibTeX: feedback.bib
 ## M2HRI: An LLM-Driven Multimodal Multi-Agent Framework for Personalized Human-Robot Interaction
 Image: M2HRI.png
 
-Authors: **Shaid Hasan**, Breenice Lee, Sujan Sarker, Tariq Iqbal
+Authors: <u>Shaid Hasan</u>, Breenice Lee, Sujan Sarker, Tariq Iqbal
 
 Venue: IEEE International Conference on Robot and Human Interactive Communication (RO-MAN) 2026
 
@@ -55,10 +55,26 @@ BibTeX: m2hri.bib
 
 ---
 
+## Leveraging Preferences for Adaptive Decision-Making in Human-Robot Interaction
+Image: preference_IROS.png
+
+Authors: Sujan Sarker, <u>Shaid Hasan</u>, JinHong Zhao, Tariq Iqbal
+
+Venue: IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) 2026
+
+Highlight: Oral Presentation
+
+[Paper](https://doi.org/10.1109/IROS61738.2026.11776808)
+[PDF](https://drive.google.com/file/d/1oeyDaGzK9VF6IkTBVV3ndxLuKkv77BjY/view)
+
+BibTeX: preferences.bib
+
+---
+
 ## A Holistic Evaluation of Teleoperation Interfaces for Robotic Manipulation
 Image: THRI_Teleop.jpg
 
-Authors: **Shaid Hasan**, Mohammad Samin Yasar, Tariq Iqbal
+Authors: <u>Shaid Hasan</u>, Mohammad Samin Yasar, Tariq Iqbal
 
 Venue: ACM Transactions on Human-Robot Interaction (THRI) 2026
 
@@ -72,7 +88,7 @@ BibTeX: teleoperation.bib
 ## M2RL: A Multimodal Multi-Interface Dataset for Robot Learning from Human Demonstrations
 Image: M2RL.png
 
-Authors: **Shaid Hasan**\*, Mohammad Samin Yasar\*, Tariq Iqbal
+Authors: <u>Shaid Hasan</u>\*, Mohammad Samin Yasar\*, Tariq Iqbal
 
 Venue: ACM International Conference on Multimodal Interaction (ICMI) 2024
 
