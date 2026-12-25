@@ -1,29 +1,52 @@
-## Oct 2026
-Two poster awards at the UVA CS Research Symposium.
+# 2026
 
-## Sep 2026
-Our paper was accepted to Nature Electronics!
+## Oct
+Best Poster Awards (Faculty Choice and Audience Choice), University of Virginia Research Symposium, 2026.
 
-## Jul 2026
-Our adaptive feedback paper was accepted to ICMI 2026.
+## Sep
+Presented our paper at IROS 2026.
 
-## Jul 2026
-I joined the ACM THRI Distinguished Reviewer Board.
+## Sep
+Our paper was accepted to Nature Electronics! First Nature paper!
 
-## Jun 2026
-Two papers accepted to IROS 2026. I also received Outstanding Reviewer Recognition at ICMI.
+## July
+Our paper was accepted to ICMI 2026. See you in Naples, Italy!
 
-## May 2026
-Two papers accepted to RO-MAN 2026.
+## July
+Accepted into the ACM THRI Distinguished Reviewer Board.
 
-## Mar 2026
-I presented at the Multi-Agentic Systems in HRI Workshop at HRI 2026.
+## June
+Received Outstanding Reviewer Recognition at ICMI 2026.
 
-## Jan 2026
-I received Outstanding Reviewer Recognition at CHI 2026.
+## June
+Two papers accepted to IROS 2026. See you in Pittsburgh!
 
-## Dec 2025
-I passed my Ph.D. qualifying exam.
+## May
+Two papers accepted to RO-MAN 2026. See you in Kitakyushu, Japan!
 
-## Nov 2025
-Our teleoperation paper was accepted to ACM THRI.
+## Mar
+Presented our paper at the Multi-Agentic Systems in HRI Workshop at HRI 2026.
+
+## Jan
+Received Outstanding Reviewer Recognition at CHI 2026.
+
+# 2025
+
+## Dec
+Passed my Ph.D. qualifying exam.
+
+## Nov
+Our paper was accepted to ACM Transactions on Human-Robot Interaction (THRI).
+
+# 2024
+
+## Nov
+Presented our paper at ICMI 2024 in San José, Costa Rica.
+
+## July
+Our paper was accepted to ICMI 2024.
+
+# 2023
+
+## Jan
+Joined the Collaborative Robotics Lab at UVA as a Graduate Research Assistant, advised by Prof. Tariq Iqbal.
