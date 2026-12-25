@@ -22,26 +22,26 @@
 
   /* Text */
   --font: "Plus Jakarta Sans", Arial, sans-serif;
-  --name-size: 36px;
+  --name-size: 24px;
   --body-size: 16px;
   --body-leading: 1.625;
   --nav-size: 15px;
-  --heading-size: 24px;
+  --heading-size: 20px;
   --tag-size: 12px;
-  --news-heading: 24px;
-  --news-size: 16px;
-  --news-gap: 12px;
+  --news-heading: 20px;
+  --news-size: 14px;
+  --news-gap: 4px;
 
   /* Publications */
   --highlight-gold: #926600;
-  --paper-title: 16px;
+  --paper-title: 15px;
   --authors: 13px;
   --venue: 13px;
   --button-size: 12px;
   --thumbnail-width: 200px;
   --thumbnail-ratio: 16 / 9;
-  --card-padding: 14px;
-  --card-gap: 16px;
+  --card-padding: 12px;
+  --card-gap: 18px;
   --image-gap: 14px;
 
   /* Colors and edges */
