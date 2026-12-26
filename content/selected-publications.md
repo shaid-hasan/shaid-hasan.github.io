@@ -33,7 +33,7 @@ Venue: ACM International Conference on Multimodal Interaction (ICMI) 2026
 
 [Paper](https://doi.org/10.1145/3776574.3831220)
 [PDF](https://drive.google.com/file/d/1US55RpqXZnx214V2stB4ddGoRB7cuDV-/view)
-[Website] (https://github.com/robot-feedback/feedback-impact)
+[Website](https://github.com/robot-feedback/feedback-impact)
 
 BibTeX: feedback.bib
 
@@ -97,6 +97,6 @@ Highlight: Oral Presentation · Top 12% of submissions
 
 [Paper](https://doi.org/10.1145/3678957.3685713)
 [PDF](https://drive.google.com/file/d/1qy1WnZTjb1RsHgVoY5CkWGE8wQWtXYTP/view)
-[Website] (https://github.com/M2RL/m2rl-dataset)
+[Website](https://github.com/M2RL/m2rl-dataset)
 
 BibTeX: m2rl.bib
