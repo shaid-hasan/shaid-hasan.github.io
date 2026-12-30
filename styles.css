@@ -209,3 +209,29 @@ section>h3{margin:18px 0 14px}
 .year-list>li>span{display:block;margin-top:3px;color:var(--muted);font-size:var(--venue)}
 
 .year-list .citation{margin-top:12px}
+
+/* Homepage profile and affiliation */
+aside{padding:24px;flex-shrink:0}
+#identity{text-align:center}
+#identity>p:first-child img{width:100%;aspect-ratio:1;object-fit:contain;border-radius:var(--radius)}
+#identity h2{font-size:var(--identity-name-size);margin:18px 0 9px}
+#identity>p{font-size:var(--identity-size);line-height:1.7;margin:0 0 12px}
+.profile-role{font-size:var(--profile-role-size);font-weight:500}
+.profile-department{font-size:var(--profile-department-size)}
+.profile-university{font-size:var(--profile-university-size)}
+#identity a{text-decoration:none}
+#identity a:hover{text-decoration:underline}
+#identity hr{border:0;border-top:1px solid var(--line);margin:20px 0}
+#identity ul{list-style:none;padding:0;text-align:left}
+#identity li{margin:0}
+#identity li a{display:flex;align-items:center;gap:14px;padding:8px;font-size:var(--professional-link-size)}
+#identity li a[href^="mailto:"]{white-space:nowrap;width:max-content;gap:8px;padding-inline:8px;font-size:var(--professional-link-size);text-decoration:underline}
+#identity li a[href^="mailto:"] img{flex:none}
+#identity li img{width:20px;height:20px;object-fit:contain}
+
+#about p{text-align:left;hyphens:none}
+@media(max-width:800px){
+ aside{display:block;order:-1}
+ #identity{max-width:330px;margin:auto}
+ #identity>p:first-child img{width:190px}
+}

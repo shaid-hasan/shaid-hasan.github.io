@@ -270,15 +270,14 @@ function detailsPage(page, source, services) {
 }
 
 async function load() {
-  const names = ['profile','navigation','news','news-tab','about','selected-publications','publications','projects','services','awards'];
+  const names = ['profile','navigation','news','about','selected-publications','publications','projects','services','awards'];
   const content = Object.fromEntries(await Promise.all(names.map(async name => [name, await read(name)])));
-  select('#profile').innerHTML = marked.parse(content.profile);
-  for (const link of select('#profile').querySelectorAll('a')) {
+  select('#identity').innerHTML = marked.parse(content.profile);
+  for (const link of select('#identity').querySelectorAll('a')) {
     link.target = '_blank';
     link.rel = 'noopener noreferrer';
   }
   select('nav').innerHTML = inline(content.navigation);
-  renderNews(select('#updates'), content['news-tab']);
 
   function navigate() {
     const page = select('#page');

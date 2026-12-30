@@ -1,0 +1,7 @@
+[Home](test-home/)
+[Research](./#projects)
+[Publications](./#publications)
+[News](./#news)
+[Service](./#services)
+[Awards & Honors](./#awards)
+[CV](documents/CV.pdf)

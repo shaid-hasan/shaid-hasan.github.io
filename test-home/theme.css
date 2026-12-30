@@ -1,0 +1,64 @@
+/* Site controls. Save and refresh localhost:8000 to preview. */
+:root {
+  /* Desktop layout */
+  --page-width: 1248px;
+  --outer-gap: 16px;
+  --sidebar-width: 288px;
+  --content-padding: 40px;
+  --section-gap: 24px;
+  --nav-gap: 8px;
+
+  /* Profile. Use auto for the original photo proportions. */
+  --photo-padding: 24px;
+  --photo-ratio: 1 / 1;
+  --photo-fit: contain;
+  --icon-size: 24px;
+  --icon-gap: 30px;
+  --year-gap: 22px;
+  --card-title-color: #000;
+  --card-title-size: 19px;
+  --year-color: #494949;
+  --project-title-size: 20px;
+  --project-body-size: 16px;
+  --project-photo-height: 260px;
+
+  /* Text */
+  --font: "Plus Jakarta Sans", Arial, sans-serif;
+  --name-size: 24px;
+  --body-size: 15px;
+  --body-leading: 1.625;
+  --nav-size: 15px;
+  --heading-size: 20px;
+  --tag-size: 12px;
+  --news-tab-size: 14px;
+  --news-tab-heading: 18px;
+  --news-heading: 20px;
+  --news-size: 15px;
+  --news-gap: 4px;
+
+  /* Publications */
+  --highlight-gold: #926600;
+  --paper-title: 15px;
+  --authors: 13px;
+  --venue: 13px;
+  --button-size: 12px;
+  --thumbnail-width: 200px;
+  --thumbnail-ratio: 16 / 9;
+  --card-padding: 12px;
+  --card-gap: 18px;
+  --image-gap: 14px;
+
+  /* Colors and edges */
+  --heading: #1e293b;
+  --text: #334155;
+  --muted: #64748b;
+  --line: #e2e8f0;
+  --surface: #fff;
+  --active: #e2e8f0;
+  --button: #f1f5f9;
+  --badge: #475569;
+  --badge-text: white;
+  --radius: 8px;
+  --dot-spacing: 25px;
+  --shadow: 0 10px 18px -6px #0f172a20;
+}

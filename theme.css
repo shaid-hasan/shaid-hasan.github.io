@@ -22,6 +22,14 @@
   --project-body-size: 16px;
   --project-photo-height: 260px;
 
+  /* Homepage identity and affiliation font sizes */
+  --identity-name-size: 24px;
+  --profile-role-size: 14px;
+  --profile-department-size: 14px;
+  --profile-university-size: 14px;
+  --identity-size: 14px;
+  --professional-link-size: 14px;
+
   /* Text */
   --font: "Plus Jakarta Sans", Arial, sans-serif;
   --name-size: 24px;
