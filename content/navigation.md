@@ -4,4 +4,4 @@
 [News](#news)
 [Service](#services)
 [Awards & Honors](#awards)
-[CV](documents/CV.pdf)
+[CV](documents//Shaid_Hasan_CV_Jan1_2027.pdf)
