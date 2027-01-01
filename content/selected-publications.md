@@ -15,12 +15,17 @@ BibTeX: vector.bib
 
 ---
 
-## Multimodal Sensory E-skin and Synchronized Haptic Interfaces for Augmented Human-Robot Interaction
-Image: nature.png
+## A Holistic Evaluation of Teleoperation Interfaces for Robotic Manipulation
+Image: THRI_Teleop.jpg
 
-Authors: Inbo Sim, Byungjoon Bae, <u>Shaid Hasan</u>, Wonjun Cho, Jikai Liu, Liheng Cai, Junseok Heo, Tariq Iqbal, Seongkook Heo, Kyusang Lee
+Authors: <u>Shaid Hasan</u>, Mohammad Samin Yasar, Tariq Iqbal
 
-Venue: Nature Electronics 2026
+Venue: ACM Transactions on Human-Robot Interaction (THRI) 2026
+
+[Paper](https://doi.org/10.1145/3785141)
+[PDF](https://drive.google.com/file/d/1Fi7MjwGn2z6wfNINOHA723oPbxUoQY22/view)
+
+BibTeX: teleoperation.bib
 
 ---
 
@@ -36,6 +41,15 @@ Venue: ACM International Conference on Multimodal Interaction (ICMI) 2026
 [Website](https://github.com/robot-feedback/feedback-impact)
 
 BibTeX: feedback.bib
+
+---
+
+## Multimodal Sensory E-skin and Synchronized Haptic Interfaces for Augmented Human-Robot Interaction
+Image: nature.png
+
+Authors: Inbo Sim, Byungjoon Bae, <u>Shaid Hasan</u>, Wonjun Cho, Jikai Liu, Liheng Cai, Junseok Heo, Tariq Iqbal, Seongkook Heo, Kyusang Lee
+
+Venue: Nature Electronics 2026
 
 ---
 
@@ -69,20 +83,6 @@ Highlight: Oral Presentation
 [PDF](https://drive.google.com/file/d/1oeyDaGzK9VF6IkTBVV3ndxLuKkv77BjY/view)
 
 BibTeX: preferences.bib
-
----
-
-## A Holistic Evaluation of Teleoperation Interfaces for Robotic Manipulation
-Image: THRI_Teleop.jpg
-
-Authors: <u>Shaid Hasan</u>, Mohammad Samin Yasar, Tariq Iqbal
-
-Venue: ACM Transactions on Human-Robot Interaction (THRI) 2026
-
-[Paper](https://doi.org/10.1145/3785141)
-[PDF](https://drive.google.com/file/d/1Fi7MjwGn2z6wfNINOHA723oPbxUoQY22/view)
-
-BibTeX: teleoperation.bib
 
 ---
 

@@ -23,6 +23,17 @@ Authors: Inbo Sim, Byungjoon Bae, <u>Shaid Hasan</u>, Wonjun Cho, Jikai Liu, Lih
 
 Venue: Nature Electronics 2026
 
+## A Holistic Evaluation of Teleoperation Interfaces for Robotic Manipulation
+Image: THRI_Teleop.jpg
+
+Authors: <u>Shaid Hasan</u>, Mohammad Samin Yasar, Tariq Iqbal
+
+Venue: ACM Transactions on Human-Robot Interaction (THRI) 2026
+
+[Paper](https://doi.org/10.1145/3785141)
+[PDF](https://drive.google.com/file/d/1Fi7MjwGn2z6wfNINOHA723oPbxUoQY22/view)
+
+BibTeX: teleoperation.bib
 
 ## Impact of Adaptive Feedback in Multimodal Human-Agent Interaction
 Image: Feedback_ICMI.png
@@ -81,17 +92,6 @@ Highlight: Oral Presentation
 
 BibTeX: m2hri.bib
 
-## A Holistic Evaluation of Teleoperation Interfaces for Robotic Manipulation
-Image: THRI_Teleop.jpg
-
-Authors: <u>Shaid Hasan</u>, Mohammad Samin Yasar, Tariq Iqbal
-
-Venue: ACM Transactions on Human-Robot Interaction (THRI) 2025
-
-[Paper](https://doi.org/10.1145/3785141)
-[PDF](https://drive.google.com/file/d/1Fi7MjwGn2z6wfNINOHA723oPbxUoQY22/view)
-
-BibTeX: teleoperation.bib
 
 ## M2RL: A Multimodal Multi-Interface Dataset for Robot Learning from Human Demonstrations
 Image: M2RL.png
